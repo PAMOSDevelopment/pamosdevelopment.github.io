@@ -256,6 +256,7 @@ a{color:inherit;text-decoration:none}
   .idea--exterior .h2{white-space:nowrap;font-size:32px}
 }
 </style>
+<link rel="stylesheet" href="/assets/film.css">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -305,6 +306,7 @@ a{color:inherit;text-decoration:none}
       <span class="kicker--badge">CELINÓW INVESTMENT</span>
       <h1 class="hero__title">A detached family home<br>on the edge of the woods</h1>
       <p class="hero__sub">Detached home 165 m² · 600 m² plot · Dębe Wielkie municipality</p>
+      <a class="hero__film" href="#film"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>Watch the film of the finished house</a>
       <div class="hero__btns">
         <a class="btn solid" href="#kontakt">Book a viewing</a>
         <a class="btn ghost ghost--photo" href="/en/house/">See the house offer</a>
@@ -321,6 +323,35 @@ a{color:inherit;text-decoration:none}
     <div class="stat"><div class="n">600<i>m²</i></div><div class="l">Plot</div></div>
   </section>
 </div>
+
+<!-- FILM: gotowy dom -->
+<section class="film" id="film">
+  <div class="wrap film__grid">
+    <div>
+      <span class="film__badge"><i></i>The house is built</span>
+      <h2 class="h2">See the finished house in 50 seconds</h2>
+      <p class="lead">The first house in Celinów is built and waiting for its new owners. Fly over the plot, step inside and see how the interiors can look once furnished.</p>
+      <ul class="film__list">
+        <li>Real drone and interior footage – as of December 2026</li>
+        <li>600 m² plot, terrace and garage, forest right behind the fence</li>
+        <li>Sample interior arrangements by PAMOS Interior Design</li>
+      </ul>
+      <div class="film__btns">
+        <a class="btn solid" href="#kontakt">Book a viewing</a>
+        <a class="btn ghost" href="/en/house/">See the house offer</a>
+      </div>
+      <p class="film__note">Furniture and decor in some shots are AI visualisations – the house is sold in developer standard.</p>
+    </div>
+    <div class="film__media" data-film-inline>
+      <img src="/assets/video/celinow-dom-poster.jpg" alt="Film – the house in Celinów" loading="lazy" width="720" height="1280">
+      <button class="film__start" type="button" aria-label="Play the film: the finished house in Celinów">
+        <span class="film__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
+        <span class="film__dur">▶ 0:51</span>
+        <span class="film__snd">With sound</span>
+      </button>
+    </div>
+  </div>
+</section>
 
 <!-- IDEA -->
 <section class="idea section idea--wide">
@@ -574,5 +605,6 @@ document.getElementById('contactForm').addEventListener('submit', async function
 });
 </script>
 
+<script src="/assets/film.js" defer></script>
 </body>
 </html>

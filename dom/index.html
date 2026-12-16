@@ -218,6 +218,7 @@ a{color:inherit;text-decoration:none}
   .footer__dev img{margin-top:34px}
 }
 </style>
+<link rel="stylesheet" href="/assets/film.css">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -255,6 +256,7 @@ a{color:inherit;text-decoration:none}
   <!-- GALERIA -->
   <div class="gallery">
     <figure class="gallery__mainwrap" onclick="openLB(0)">
+      <button class="gallery__film" type="button" data-film-open><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>Film z gotowego domu <small>0:51</small></button>
       <img id="mainImg" class="gallery__main" src="/assets/wiz/strefa-dzienna-1.jpg" alt="Strefa dzienna">
       <figcaption class="gallery__cap" id="mainCap">Strefa dzienna</figcaption>
     </figure>
@@ -550,5 +552,6 @@ document.getElementById('contactForm').addEventListener('submit', async function
 });
 </script>
 
+<script src="/assets/film.js" defer></script>
 </body>
 </html>
