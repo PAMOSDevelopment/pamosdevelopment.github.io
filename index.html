@@ -419,9 +419,17 @@ a{color:inherit;text-decoration:none}
     <p class="kicker">Bryła i otoczenie</p>
     <h2 class="h2">Taras, ogród, przestrzeń i okolica, w której się zakochasz</h2>
     <p class="lead">Nowoczesna bryła z dachem w grafitowej blasze, na w pełni ogrodzonej działce 600 m². Bezprogowe przeszklenia HS otwierają salon na taras i ogród, automatyczna brama wita Cię od pierwszego dnia, a od strony lasu czeka dodatkowa furtka.</p>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px">
-      <div class="room__media"><img class="lbimg" onclick="openLB(this.src)" src="/assets/wiz/elewacja-front.jpg" alt="Bryła domu od frontu"></div>
-      <div class="room__media"><img class="lbimg" onclick="openLB(this.src)" src="/assets/wiz/elewacja-ogrod.jpg" alt="Bryła domu od ogrodu"></div>
+    <div class="ext">
+      <div class="ext__vid" data-film-loop>
+        <video src="/assets/video/celinow-bryla.mp4" poster="/assets/video/celinow-bryla-poster.jpg" muted loop playsinline preload="none" aria-label="Film – bryła domu i okolica"></video>
+        <span class="ext__tag"><i></i>Film · 0:25</span>
+        <button class="ext__snd" type="button" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l4 6M21 9l-4 6"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span class="off">Włącz dźwięk</span><span class="on">Wyłącz dźwięk</span></button>
+      </div>
+      <div class="ext__imgs">
+        <div class="room__media"><img class="lbimg" onclick="openLB(this.src)" src="/assets/wiz/elewacja-front.jpg" alt="Bryła domu od frontu"></div>
+        <div class="room__media"><img class="lbimg" onclick="openLB(this.src)" src="/assets/wiz/elewacja-ogrod.jpg" alt="Bryła domu od ogrodu"></div>
+      </div>
+    </div>
     </div>
   </div>
 </section>

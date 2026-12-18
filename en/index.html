@@ -419,9 +419,17 @@ a{color:inherit;text-decoration:none}
     <p class="kicker">Form and surroundings</p>
     <h2 class="h2">A terrace, garden, space and a setting you'll fall in love with</h2>
     <p class="lead">A modern form with a graphite metal roof, on a fully fenced 600 m² plot. Threshold-free HS sliding glazing opens the living room onto the terrace and garden, an automatic gate welcomes you from day one, and an extra gate leads out towards the forest.</p>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px">
-      <div class="room__media"><img class="lbimg" onclick="openLB(this.src)" src="/assets/wiz/elewacja-front.jpg" alt="The house seen from the front"></div>
-      <div class="room__media"><img class="lbimg" onclick="openLB(this.src)" src="/assets/wiz/elewacja-ogrod.jpg" alt="The house seen from the garden"></div>
+    <div class="ext">
+      <div class="ext__vid" data-film-loop>
+        <video src="/assets/video/celinow-bryla.mp4" poster="/assets/video/celinow-bryla-poster.jpg" muted loop playsinline preload="none" aria-label="Film – the house and its surroundings"></video>
+        <span class="ext__tag"><i></i>Film · 0:25</span>
+        <button class="ext__snd" type="button" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l4 6M21 9l-4 6"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span class="off">Sound on</span><span class="on">Sound off</span></button>
+      </div>
+      <div class="ext__imgs">
+        <div class="room__media"><img class="lbimg" onclick="openLB(this.src)" src="/assets/wiz/elewacja-front.jpg" alt="The house seen from the front"></div>
+        <div class="room__media"><img class="lbimg" onclick="openLB(this.src)" src="/assets/wiz/elewacja-ogrod.jpg" alt="The house seen from the garden"></div>
+      </div>
+    </div>
     </div>
   </div>
 </section>
